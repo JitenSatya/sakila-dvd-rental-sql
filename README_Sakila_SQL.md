@@ -114,22 +114,14 @@ The stores are almost identical: Store 2 has about 2.5% more rentals, but revenu
 
 | Task | Screenshot |
 |---|---|
-| D: most rented films | <img width="275" height="236" alt="q1_top_films" src="https://github.com/user-attachments/assets/0be5fccc-d16e-410b-a2bc-834a53b31ff4" />
- |
-| E: rentals per category | <img width="227" height="357" alt="q1_category_rentals" src="https://github.com/user-attachments/assets/7d450a4a-0436-4e09-91fa-c63946bad7e3" />
- |
-| F: films with no stock | <img width="941" height="618" alt="q1_unstocked_films" src="https://github.com/user-attachments/assets/0d3e4e68-376b-4142-b46e-e294a4015efc" />
- |
-| I: customers per country |<img width="278" height="238" alt="q2_customers_by_country" src="https://github.com/user-attachments/assets/dc001755-fde4-4115-87b3-f3f5a6a76acc" />
- |
-| J: rentals per country | <img width="261" height="233" alt="q2_rentals_by_country" src="https://github.com/user-attachments/assets/ac2afccb-d0b5-4015-8bdf-a7d725905fa6" />
- |
-| N: late returns by store | <img width="191" height="104" alt="q3_late_by_store" src="https://github.com/user-attachments/assets/a917a3c3-7511-406e-a33a-405e80a7397d" />
- |
+| D: most rented films | ![Top rented films](images/q1_top_films.png) |
+| E: rentals per category | ![Rentals per category](images/q1_category_rentals.png) |
+| F: films with no stock | ![Films without stock](images/q1_unstocked_films.png) |
+| I: customers per country | ![Customers by country](images/q2_customers_by_country.png) |
+| J: rentals per country | ![Rentals by country](images/q2_rentals_by_country.png) |
+| N: late returns by store | ![Late returns by store](images/q3_late_by_store.png) |
 
-All queries (tasks A to N, with comments) are in [sakila_queries.sql].
-
-.
+All queries (tasks A to N, with comments) are in [`sakila_queries.sql`](sakila_queries.sql).
 
 ---
 
